@@ -1,0 +1,24 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# 工具运行产物（报告 / 隔离区 / 删除日志）
+.dupfind/
+.dupfind_quarantine/
+.simfind/
+.simfind_quarantine/
+tests/_*/
+tests/_demo*/
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# 本地助手 / 笔记目录
+.workbuddy/
